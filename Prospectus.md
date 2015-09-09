@@ -8,7 +8,11 @@ Our team is going to produce a mobile application on the iOS platform. The purpo
  The drivers will have their locations recorded on the map so that users can see where they are at. Other target users could include even a hot dog stand vendor who would like to have his location appear on our app as "open" so users know which street intersection the hot dog vendor is at. 
 
 ## Technical Skills
-There will be many different challenges with this project. One area that we will be able to demonstrate knowledge and enhance our skills will be with using GPS and maps within our application. This is important because the functionality of our application requires being able to track the drivers. Another area of technical expertise that we will be working with includes the database and backend system we will have to implement to keep track of all of our users information.
+There will be many different challenges with this project.
+
+One area that we will be able to demonstrate knowledge and enhance our skills will be with using GPS and maps within our application. This is important because the functionality of our application requires being able to track the drivers. 
+
+Another area of technical expertise that we will be working with includes integrating a secure payment system within our application. Often times people do not carry cash on them, and many street vendors are unable to accept credit card payment. By allowing our application to not only connect consumer and provider we will be able to provide the medium in which payment can safely and security occur as well. 
 
 
 ## Software Engineering Code of Ethics and Professional Practice
@@ -28,3 +32,6 @@ There will be many different challenges with this project. One area that we will
  7.) 7.03. Credit fully the work of others and refrain from taking undue credit.
 
  8.) 8.06. Improve their knowledge of this Code, its interpretation, and its application to their work.
+
+
+
