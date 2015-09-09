@@ -17,9 +17,9 @@ There will be many different challenges with this project. One area that we will
 
  3.) 7.02. Assist colleagues in professional development.
 
- 4.)
+ 4.) 1.05. Cooperate in efforts to address matters of grave public concern caused by software, its installation, maintenance, support or documentation.
 
- 5.)
+ 5.) 2.05. Keep private any confidential information gained in their professional work, where such confidentiality is consistent with the public interest and consistent with the law.
 
  6.) 6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.
 
