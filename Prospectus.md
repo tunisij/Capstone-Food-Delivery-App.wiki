@@ -1,6 +1,8 @@
 # Food Truck App
 
 
+## About 
+
 Our team is going to produce a mobile application on the iOS platform. The purpose of our application is to provide communication between people who drive food delivery vehicles and customers looking to purchase food. The drivers will have their locations recorded on the map so that users can see where they are at. 
 
 ## Technical Skills
@@ -9,11 +11,11 @@ There will be many different challenges with this project. One area that we will
 
 ## Software Engineering Code of Ethics and Professional Practice
 
-### 1.** 3.03.** Identify, define and address ethical, economic, cultural, legal and environmental issues related to work projects.
-### 2. 5.01 Ensure good management for any project on which they work, including effective procedures for promotion of quality and reduction of risk.
-### 3.
-### 4.
-### 5.
-### 6.
-### 7.
-### 8.
+ 1.) 3.03. Identify, define and address ethical, economic, cultural, legal and environmental issues related to work projects.
+ 2.) 5.01. Ensure good management for any project on which they work, including effective procedures for promotion of quality and reduction of risk.
+ 3.) 7.02. Assist colleagues in professional development.
+ 4.)
+ 5.)
+ 6.)
+ 7.) 7.03. Credit fully the work of others and refrain from taking undue credit.
+ 8.) 8.06. Improve their knowledge of this Code, its interpretation, and its application to their work.
