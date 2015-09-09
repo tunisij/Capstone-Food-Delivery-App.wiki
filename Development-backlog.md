@@ -1,6 +1,4 @@
-# **Development backlog**
-
- Login System
+ Login System w/Facebook integration
 
  GPS Tracking
 
