@@ -1,0 +1,10 @@
+# Food Truck App
+
+
+Our team is going to produce a mobile application on the iOS platform. The purpose of our application is to provide communication between people who drive food delivery vehicles and customers looking to purchase food. The drivers will have their locations recorded on the map so that users can see where they are at. 
+
+### Technical Skills
+There will be many different challenges with this project. One area that we will be able to demonstrate knowledge and enhance our skills will be with using GPS and maps within our application. This is important because the functionality of our application requires being able to track the drivers. Another area of technical expertise that we will be working with includes the database and backend system we will have to implement to keep track of all of our users information.
+
+
+### Software Engineering Code of Ethics and Professional Practice
