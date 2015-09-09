@@ -21,7 +21,7 @@ There will be many different challenges with this project. One area that we will
 
  5.)
 
- 6.)
+ 6.) 6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.
 
  7.) 7.03. Credit fully the work of others and refrain from taking undue credit.
 
