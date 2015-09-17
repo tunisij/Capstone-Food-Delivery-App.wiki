@@ -1,2 +1,9 @@
-This is John Tunisi's Journal which will house information on my tasks that I am working on/completed.
-Come back later and maybe I will have done something...probably not though :100: 
+Welcome to John Tunisi's journal! Updates will be sporadic and most definitely inaccurate. :100:
+
+------------------------------------------------------------------------------
+###  Time Spent | Task
+------------------------------------------------------------------------------
+ 2h 30m     | Imported frameworks. Validated Parse is working
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
