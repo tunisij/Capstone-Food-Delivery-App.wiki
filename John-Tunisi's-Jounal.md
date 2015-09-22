@@ -4,6 +4,7 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 |--------|---------------------------------------------------------------------------------------------------------|
 | 2h 30m | Imported frameworks. Validated Parse.                                                                   |
 | 1h     | Came up with specific tasks for the burndown chart and assigned each task an estimated completion time. |
+| 1h 30m |                                                                                                         |
 
 
 :100:
