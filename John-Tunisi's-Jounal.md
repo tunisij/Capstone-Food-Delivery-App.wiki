@@ -6,6 +6,5 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 1h     | Came up with specific tasks for the burndown chart and assigned each task an estimated completion time. |
 | 2h 30m | Integrated Facebook login.                                                                              |
 | 3h     | Did more Facebook login things and played around with storyboard.
-|
 
 :100:
