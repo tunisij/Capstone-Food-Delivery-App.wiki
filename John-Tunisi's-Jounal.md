@@ -7,5 +7,7 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 2h 30m | Integrated Facebook login.                                                                              |
 | 3h     | Did more Facebook login things and played around with storyboard.
 | 2h     | Made login screen seque correctly
+| 1h     | Team meeting on application design concepts
+| 1h     | Team meeting on concept application
 
 :100:
