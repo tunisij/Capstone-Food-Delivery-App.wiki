@@ -11,5 +11,7 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 1h     | Team meeting on concept application
 | 1h 30m | Setup Driver boolean to show/hide driver tab
 | 30m    | Learned to use assets and added tab bar icons
+| 1h     | Team meeting on maps and design
+| 1h     | Map zooms to location, model is setup correctly.
 
 :100:
