@@ -6,13 +6,12 @@ Our team is making good progress so far. We have created the frameworks of our u
 
 
 ## Problems Encountered:
-One of the largest and most consistent problems that our team seems to encounter has to deal with the newness of doing our project in Swift 2.
- Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?
+One of the largest and most consistent problems that our team seems to encounter has to deal with the newness of doing our project in Swift 2. Most of the error messages and warnings that we are receiving from XCode 7 are brand new warnings and error messages that have never been seen before. However, it is exciting to be using such new technology and to be the developers experiencing these problems first hand. 
 
 ## Projected Progress: 
 The next sprint we hope to get a lot accomplished. Within the next sprint we will be focusing on allowing a customer to create and add an order, and allow for it to show up within a drivers available jobs. We will need to implement restrictions such as a distance of jobs that appear, and  that only one driver is able to accept one job.
 What changes to the backlog or team assignments need to be made (if any) to for the next sprint?
 
-Update of burn down chart: Update your burn-down chart according to the progress made and new effort estimates that you can make after the most recent experiences. Conclude the overall status of the project and adjust the product backlog accordingly.
 
-Conclusion: Brief overview of the status of the group and project overall.
+## Conclusion: 
+Overall our project is coming along well. There have been some unexpected struggles, but also some unexpected victories. It seems that we were able to accurately estimate the amount of work hours required for Sprint 1 results, and hope that time management transfers over through this next sprint as well. 
