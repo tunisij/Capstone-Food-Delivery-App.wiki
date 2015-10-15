@@ -13,5 +13,6 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 30m    | Learned to use assets and added tab bar icons
 | 1h     | Team meeting on maps and design
 | 1h     | Map zooms to location, model is setup correctly.
+| 2h     | Worked on orders tab. Removed history tab (old orders will appear in the orders table).
 
 :100:
