@@ -15,5 +15,7 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 1h     | Map zooms to location, model is setup correctly.
 | 2h     | Worked on orders tab. Removed history tab (old orders will appear in the orders table).
 | 2h     | Team meeting on Orders tab.
+| 4h     | Imported MMDrawerController via pods. Added drawer menu and hooked existing views to it. Refactored  code.
+| 1h     | Worked with Travis on Driver view 
 
 :100:
