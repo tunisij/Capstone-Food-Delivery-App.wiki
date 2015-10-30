@@ -43,3 +43,5 @@ Went over several tutorials as I tried to decide best way to implement driver UI
 Wednesday, October 28th, 2000-2300 (3 hours):
 Work towards implementing driver UI.
 
+Thursday, October 29th, 1800-21000 (3 hours):
+Worked through more xCode tutorials. John helped me with Driver. Then everything broke for some reason.
