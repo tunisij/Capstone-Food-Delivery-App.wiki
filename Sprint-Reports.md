@@ -9,9 +9,10 @@ We decided that our program would look and be easier to use if we disbanded our 
 
 ## Problems Encountered: Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?
 
-1. Organization
-2. Frameworks / pushing-pulling dependencies
-3. No 
+As we got deeper into the details of our project it became harder to manage and keep track of who is working on what. We solved this issue by using a Kanban board. The board allows us to show what is ready to be worked on, what is currently being worked on, and what is finished. Additionally we were able to assign tasks to individuals so we could see who was working on what parts.
+
+Another issue we encountered as the frameworks and dependencies began to add up was portability of the project. Often times using XCodes built in Git did not properly commit / push all of the necessary frameworks required to build the project. The solution to this was to not use XCodes git when adding additional frameworks, but rather use the standard command line version. 
+
 
 ## Projected Progress: What changes to the backlog or team assignments need to be made (if any) to for the next sprint?
 
