@@ -7,7 +7,7 @@ Reflect on the progress of the team to date. Where are things going particularly
 We have made a lot of progress in getting our core features working. A user is able to create an account, create orders and have them saved to the database, have those orders viewable in their current orders page, and drivers are able to view the current open orders. We got rid of MapKit and added Google Maps and that is working better for various reasons. It is looks better, and has a better API library that is more friendly to developers. 
 We decided that our program would look and be easier to use if we disbanded our original Tab Bar Controller and switched to a Side Swipe / Drawer Menu. 
 
-## Problems Encountered: Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?
+## Problems Encountered: 
 
 As we got deeper into the details of our project it became harder to manage and keep track of who is working on what. We solved this issue by using a Kanban board. The board allows us to show what is ready to be worked on, what is currently being worked on, and what is finished. Additionally we were able to assign tasks to individuals so we could see who was working on what parts.
 
