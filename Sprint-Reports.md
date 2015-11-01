@@ -1,3 +1,24 @@
+# Sprint Report 2
+
+## Progress Reflection: 
+
+Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished?
+
+We have made a lot of progress in getting our core features working. A user is able to create an account, create orders and have them saved to the database, have those orders viewable in their current orders page, and drivers are able to view the current open orders. We got rid of MapKit and added Google Maps and that is working better for various reasons. It is looks better, and has a better API library that is more friendly to developers. 
+We decided that our program would look and be easier to use if we disbanded our original Tab Bar Controller and switched to a Side Swipe / Drawer Menu. 
+
+## Problems Encountered: Comment on any significant problems with technical progress or group management. Have there been any substantial changes made to effort estimation and why?
+
+1. Organization
+2. Frameworks / pushing-pulling dependencies
+3. No 
+
+## Projected Progress: What changes to the backlog or team assignments need to be made (if any) to for the next sprint?
+
+Update of burn down chart: Update your burn-down chart according to the progress made and new effort estimates that you can make after the most recent experiences. Conclude the overall status of the project and adjust the product backlog accordingly.
+Conclusion: Brief overview of the status of the group and project overall.
+
+
 # Sprint Report 1
 
 
