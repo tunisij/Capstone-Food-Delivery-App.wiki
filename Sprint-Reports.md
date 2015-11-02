@@ -2,7 +2,6 @@
 
 ## Progress Reflection: 
 
-Reflect on the progress of the team to date. Where are things going particularly well? What lessons have been learned so far? What has been accomplished?
 
 We have made a lot of progress in getting our core features working. A user is able to create an account, create orders and have them saved to the database, have those orders viewable in their current orders page, and drivers are able to view the current open orders. We got rid of MapKit and added Google Maps and that is working better for various reasons. It is looks better, and has a better API library that is more friendly to developers. 
 We decided that our program would look and be easier to use if we disbanded our original Tab Bar Controller and switched to a Side Swipe / Drawer Menu. 
