@@ -45,3 +45,6 @@ Work towards implementing driver UI.
 
 Thursday, October 29th, 1800-21000 (3 hours):
 Worked through more xCode tutorials. John helped me with Driver. Then everything broke for some reason.
+
+Sunday, November 1st, 1900-2200 (3 hours):
+Connected driver page to Parse. Added request/accepted order views.
