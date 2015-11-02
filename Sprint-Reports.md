@@ -16,8 +16,17 @@ Another issue we encountered as the frameworks and dependencies began to add up 
 
 ## Projected Progress: What changes to the backlog or team assignments need to be made (if any) to for the next sprint?
 
+We have decided to remove GPS tracking of orders from the backlog.  We figure that drivers will be using their own dedicated maps app on their iPhone for navigation.  Our map functionality will be mainly for the customer to find open places to order from, and grabbing the pick-up and drop-off locations for the order submission.  This puts less burden on us to recreate all of the functionality that is in a maps application, which all users already have on their phone.  Users don't need two of the same apps on their device, so this allows us to slim down our application.
+
 Update of burn down chart: Update your burn-down chart according to the progress made and new effort estimates that you can make after the most recent experiences. Conclude the overall status of the project and adjust the product backlog accordingly.
 Conclusion: Brief overview of the status of the group and project overall.
+The past two weeks, we have all become more familiar with xcode and how to build interfaces.  As a result, we have made some positive strides with the interface and some of the functionality of our application. 
+
+Whats left to work on:
+Finish places finder on home page. 
+Look, feel, color of application.
+Notifications.
+
 
 
 # Sprint Report 1
