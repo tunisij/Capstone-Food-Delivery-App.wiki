@@ -17,5 +17,6 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 2h     | Team meeting on Orders tab.
 | 4h     | Imported MMDrawerController via pods. Added drawer menu and hooked existing views to it. Refactored  code.
 | 1h     | Worked with Travis on Driver view 
+| 1h     | Changed settings page to a table
 
 :100:
