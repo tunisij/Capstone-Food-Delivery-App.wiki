@@ -22,3 +22,26 @@ Worked on learning UITableView in Swift and how to build table views with segues
 
 October 12: 30m
 Team meeting to prepare for Sprint 1.
+
+October 19: 2h
+Team meeting to work on orders page, re-assign roles.
+
+October 24: 2h
+Research on GoogleMaps.  Implement GoogleMaps in separate project.
+
+October 25: 3h
+More work on GoogleMaps.
+
+October 28: 2h
+Research, playing with GooglePlaces API.
+
+October 29: 1h
+Implement GoogleMaps framework and Map into Project.
+
+November 1: 2h
+Working on GooglePlaces, Getting locations of relative places from Google in Json format.
+
+November 4: 1h
+Working on parsing Json response from Google.
+
+
