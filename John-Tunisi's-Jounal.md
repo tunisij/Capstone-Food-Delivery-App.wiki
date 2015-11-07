@@ -19,5 +19,6 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 1h     | Worked with Travis on Driver view 
 | 1h     | Changed settings page to a table
 | 2h 30m | Fixed login page, researched.
+| 2h     | Added password reset. Added to settings page. Fixed merge issues.
 
 :100:
