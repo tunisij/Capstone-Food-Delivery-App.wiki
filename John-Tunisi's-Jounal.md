@@ -21,5 +21,6 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 2h 30m | Fixed login page, researched.
 | 2h     | Added password reset. Added to settings page. Fixed merge issues.
 | 2h     | Settings page now has delivery locations table and entry view controller.
+| 30m    | Team meetin
 
 :100:
