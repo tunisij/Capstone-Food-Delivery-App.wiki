@@ -23,5 +23,6 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 2h     | Settings page now has delivery locations table and entry view controller.
 | 30m    | Team meeting
 | 2h 30m | Added driver signup page functionality and show/hide logic in menus
+| 20m    | Fixed small things from last commit dealing with drivers
 
 :100:
