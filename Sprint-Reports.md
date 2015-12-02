@@ -1,3 +1,19 @@
+# Sprint Report 3
+
+## Progress Reflection: 
+
+On our Home screen, a user can now search for places to order delivery.  These places show up as pins on the map view, and when selected, a place information view will appear with the name and address of the location, as well as its open status.
+
+## Problems Encountered: 
+
+We encountered a limitation with the google map while attempting to add a button to the information view on the map.  The info view is actually painted onto the google map when it is created, so there is no way to add an action for a button.  This button will need to be moved somewhere else on the home view controller.  
+
+## Projected Progress: 
+With the majority of our functionality implemented, we can move forward with improving the overall look of the application.  We will also write test cases to make sure the application is fully functional.
+
+Conclusion: Brief overview of the status of the group and project overall.
+At this point we have most of our functionality and features working. We can now move to testing and improving the look of the app to make it more user friendly.
+
 # Sprint Report 2
 
 ## Progress Reflection: 
