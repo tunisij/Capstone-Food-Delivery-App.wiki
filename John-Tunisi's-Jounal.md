@@ -25,5 +25,6 @@
 | 1h     | Added delivery locations logic
 | 1h 30m | Added dispute center
 | 30m    | Code refactor
+| 40m    | Added Facebook login back
 
 :100:
