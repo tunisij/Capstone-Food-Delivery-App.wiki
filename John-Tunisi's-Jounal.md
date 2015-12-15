@@ -26,5 +26,6 @@ Welcome to John Tunisi's journal! Updates will be sporadic and most definitely i
 | 20m    | Fixed small things from last commit dealing with drivers
 | 1h     | Added delivery locations logic
 | 1h 30m | Added dispute center
+| 30m    | Code refactor
 
 :100:
