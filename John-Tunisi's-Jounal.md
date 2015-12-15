@@ -26,5 +26,6 @@
 | 1h 30m | Added dispute center
 | 30m    | Code refactor
 | 40m    | Added Facebook login back
+| 30m    | Search distance saves
 
 :100:
