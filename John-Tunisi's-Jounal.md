@@ -27,5 +27,6 @@
 | 30m    | Code refactor
 | 40m    | Added Facebook login back
 | 30m    | Search distance saves
+| 1h     | Worked on Final Report
 
 :100:
