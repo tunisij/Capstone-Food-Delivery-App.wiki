@@ -4,8 +4,6 @@
 
  Options/feedback page
 
- GPS Tracking
-
  Discuss ViewControllers we will be using
 
  Client side request system
