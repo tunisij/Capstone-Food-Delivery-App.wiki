@@ -11,3 +11,9 @@
  Driver side interface for viewing outstanding requests
 
  Secure payment system
+
+ MapView to find places to order delivery
+
+ Favorite Places List
+
+ Settings page
